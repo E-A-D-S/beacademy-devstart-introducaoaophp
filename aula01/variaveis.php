@@ -6,14 +6,14 @@ $tenhoEmprego = false;
 //inteiro = integer
 $idade = 2006;
 //srting
-$nome = "EDUARDO";
+$nome = "FULANO";
 $cfp = "000.000.000-00"; // usar string
 //float
 $valor = 4.567655;
 
-$nome = "EDUARDO";
+$nome = "FULANO";
 $idade = "28";
-$endereco = "Rua Exemplo, 100";
+$endereco = "Rua Exemplo 100";
 $telefone = "(11) (11) 90000-0000";
 $cidade = "Cidade Exemplo";
 
