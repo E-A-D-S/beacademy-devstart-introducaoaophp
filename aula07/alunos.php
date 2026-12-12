@@ -2,7 +2,7 @@
 
 $a1 = [
     "nome" =>"Pessoa Exemplo",
-    "email" => "exemplo@exemplo.com",
+    "email" => "aluno3@exemplo.com",
     "telefone" =>"(11) (11) 90000-0000",
     "notas" =>[
         9,
@@ -15,8 +15,8 @@ $a1 = [
 
     $a2 = [
         "nome" =>"Pessoa Exemplo",
-        "email" => "exemplo@exemplo.com",
-        "telefone" =>"(11) 90000-0000",
+        "email" => "aluno4@exemplo.com",
+        "telefone" =>"(11) (11) 90000-0000",
         "notas" =>[
             8,
             6,

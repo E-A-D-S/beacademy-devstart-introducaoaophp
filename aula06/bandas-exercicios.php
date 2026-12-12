@@ -2,15 +2,15 @@
 
 $c1 = [
  "nome" => "Pessoa Exemplo", 
-  "email" => "exemplo@exemplo.com",
+  "email" => "aluno1@exemplo.com",
    "telefone" => "(11) (11) 90000-0000",
 
 ];
 
 $c2 = [
     "nome" => "Pessoa Exemplo", 
-     "email" => "exemplo@exemplo.com",
-      "telefone" => "(11) 90000-0000",
+     "email" => "aluno2@exemplo.com",
+      "telefone" => "(11) (11) 90000-0000",
       
 ];
 
